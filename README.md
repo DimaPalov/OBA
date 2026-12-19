@@ -1,4 +1,4 @@
 # OBA
 
 ссылка на презентацию:
-https://docs.google.com/presentation/d/1v7n4LAqHfFQjDU1Y3IBnUoQhS8CAFdsfbdOm23TDxls/edit?usp=sharing
+https://docs.google.com/presentation/d/1qdvyy1UvlnpEdGXvvrFQjm-RL1IiKvuJdIGO5obPS5I/edit?usp=sharing
